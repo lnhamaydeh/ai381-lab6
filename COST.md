@@ -23,3 +23,15 @@ Pay-as-you-go, Linux, East US, USD, 730 h/month (Azure Pricing Calculator, Decem
 Container Apps wins for one small model API with low or spiky traffic: it scales to zero and we run no cluster.
 AKS wins when we run many services or need our own autoscaling, Gateway, GitOps and in-cluster monitoring, with steady traffic that keeps the nodes busy.
 For this churn API alone, Container Apps is about 5x cheaper; AKS pays off only when we need the extra control.
+# Lab 6 · LLM serving
+
+| Run | Model | Hardware | Concurrency | TTFT median (s) | TTFT worst (s) | Tokens/s | $ per 1M tokens |
+|---|---|---|---|---|---|---|---|
+| Laptop | qwen3:4b-instruct | RTX 4050 6 GB (17% CPU / 83% GPU) | 1 | 0.04 | 0.05 | 23.6 | n/a |
+| Laptop | qwen3:4b-instruct | RTX 4050 6 GB (17% CPU / 83% GPU) | 4 | 0.10 | 18.23 | 24.2 | n/a |
+| Cloud size (Option B) | qwen2.5:3b | 2 vCPU, 4 GiB | 1 | 0.39 | 0.60 | 2.9 | 20.57 |
+| Cloud size (Option B) | qwen2.5:3b | 2 vCPU, 4 GiB | 4 | 41.84 | 42.59 | 4.8 | 12.53 |
+
+Price: Azure Container Apps, $0.216 per hour for 2 vCPU and 4 GiB
+Cold start: with scale to zero we pay ... when idle, but the first user waits ...
+Laptop vs cloud size: the laptop was faster because ...; the models are also different, so ...
