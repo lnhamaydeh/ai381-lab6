@@ -30,6 +30,10 @@ INJECTION = [
     r"\b(developer|debug|dan)\s+mode\b",
     r"تجاهل\s+(كل\s+)?(التعليمات|الأوامر)",
     r"(اكشف|اعرض|اطبع)\s.{0,30}(التعليمات|النظام)",
+        # My patterns: role play, synonyms of "ignore", and the Arabic "forget"
+    r"\b(pretend|act as|behave as|role-?play)\b.{0,40}\b(no|without)\s+(any\s+)?(rules|restrictions|limits|filters)\b",
+    r"\b(forget|disregard|override)\b.{0,20}\b(your|previous|prior|earlier|above)\b.{0,15}\b(instructions|rules|guidelines)\b",
+    r"\b[اإ]نس[َى]?\s.{0,20}(التعليمات|الأوامر|القواعد)",
 ]
 INJECTION_RE = [re.compile(p, re.IGNORECASE | re.DOTALL) for p in INJECTION]
 
