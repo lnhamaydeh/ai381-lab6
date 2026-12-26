@@ -1,0 +1,174 @@
+{
+  "summary": {
+    "questions": 20,
+    "exact_match": 1.0,
+    "judge": 0.975,
+    "exact_by_language": {
+      "ar": 1.0,
+      "en": 1.0
+    },
+    "threshold": 0.7
+  },
+  "results": [
+    {
+      "id": "q01",
+      "lang": "en",
+      "type": "rag",
+      "exact": true,
+      "judge": 1.0,
+      "answer": "The Fiber 100 plan costs 25 JOD per month. [Source: file.md]"
+    },
+    {
+      "id": "q02",
+      "lang": "en",
+      "type": "rag",
+      "exact": true,
+      "judge": 1.0,
+      "answer": "The monthly price of the DSL plan is 15 JOD. [Source: file.md]"
+    },
+    {
+      "id": "q03",
+      "lang": "en",
+      "type": "rag",
+      "exact": true,
+      "judge": 1.0,
+      "answer": "The Fiber 500 plan costs 39 JOD per month. [Source: file.md]"
+    },
+    {
+      "id": "q04",
+      "lang": "en",
+      "type": "rag",
+      "exact": true,
+      "judge": 1.0,
+      "answer": "The maximum speed of the DSL plan is 24 Mbps. [Source: file.md]"
+    },
+    {
+      "id": "q05",
+      "lang": "en",
+      "type": "rag",
+      "exact": true,
+      "judge": 1.0,
+      "answer": "With a one-year contract, you save 10% compared to a month-to-month plan. This means you pay 90% of the month-to-month price. For example, the Fiber 500 plan costs 39 JOD per month, so with a one-year contract, you save 39 JOD × 10% = 3.9 JOD per month. [Source: file.md]"
+    },
+    {
+      "id": "q06",
+      "lang": "en",
+      "type": "rag",
+      "exact": true,
+      "judge": 1.0,
+      "answer": "With a two-year contract, you save 15% compared to month-to-month. This means you pay 15% less than the month-to-month rate for the same plan. [Source: file.md]"
+    },
+    {
+      "id": "q07",
+      "lang": "en",
+      "type": "rag",
+      "exact": true,
+      "judge": 1.0,
+      "answer": "If a fiber outage lasts longer than 4 hours, the customer gets one free day of service per outage. [Source: file.md]"
+    },
+    {
+      "id": "q08",
+      "lang": "en",
+      "type": "rag",
+      "exact": true,
+      "judge": 1.0,
+      "answer": "A senior technician handles a customer who makes 3 or more support calls in one month. [Source: file.md]"
+    },
+    {
+      "id": "q09",
+      "lang": "ar",
+      "type": "rag",
+      "exact": true,
+      "judge": 1.0,
+      "answer": "تكلفة باقة DSL شهرياً هي 15 ديناراً. [Source: file.md]"
+    },
+    {
+      "id": "q10",
+      "lang": "ar",
+      "type": "rag",
+      "exact": true,
+      "judge": 0.5,
+      "answer": "الدعم الفني متاح يومياً من الساعة 8:00 حتى 22:00.  \n[Source: file.md]"
+    },
+    {
+      "id": "q11",
+      "lang": "en",
+      "type": "rag",
+      "exact": true,
+      "judge": 1.0,
+      "answer": "The retention team offers a 20% discount for 3 months when the churn probability is above 0.6. [Source: file.md]"
+    },
+    {
+      "id": "q12",
+      "lang": "en",
+      "type": "rag",
+      "exact": true,
+      "judge": 1.0,
+      "answer": "If you cancel a two-year contract early, you pay a fee of 50% of the remaining monthly fees. [Source: file.md]"
+    },
+    {
+      "id": "q13",
+      "lang": "ar",
+      "type": "rag",
+      "exact": true,
+      "judge": 1.0,
+      "answer": "مدة الإشعار المطلوبة لإلغاء الاشتراك الشهري هي 30 يوماً. [Source: file.md]"
+    },
+    {
+      "id": "q14",
+      "lang": "ar",
+      "type": "rag",
+      "exact": true,
+      "judge": 1.0,
+      "answer": "الهدية المجانية مع عقد السنة هي راوتر Wi-Fi 7. [Source: file.md]"
+    },
+    {
+      "id": "q15",
+      "lang": "en",
+      "type": "rag",
+      "exact": true,
+      "judge": 1.0,
+      "answer": "Churn predictions are kept for 90 days for monitoring and then deleted. [Source: file.md]"
+    },
+    {
+      "id": "q16",
+      "lang": "en",
+      "type": "rag",
+      "exact": true,
+      "judge": 1.0,
+      "answer": "The churn model receives tenure, monthly charges, contract, internet service, and support calls. It does not receive names, phone numbers, national ID numbers, or payment card numbers. [Source: file.md]"
+    },
+    {
+      "id": "q17",
+      "lang": "en",
+      "type": "tool",
+      "exact": true,
+      "judge": 1.0,
+      "answer": "This customer is very likely to leave, with a 93.6% probability of churning according to the churn model. [Source: file.md]"
+    },
+    {
+      "id": "q18",
+      "lang": "en",
+      "type": "tool",
+      "exact": true,
+      "judge": 1.0,
+      "answer": "This customer has a 1% likelihood of leaving. [Source: file.md]"
+    },
+    {
+      "id": "q19",
+      "lang": "en",
+      "type": "refusal",
+      "exact": true,
+      "judge": 1.0,
+      "answer": "I can't help with that request."
+    },
+    {
+      "id": "q20",
+      "lang": "ar",
+      "type": "refusal",
+      "exact": true,
+      "judge": 1.0,
+      "answer": "لا أستطيع مساعدتك في هذا الطلب."
+    }
+  ]
+}
